@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jay's Questionbank</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background: #f9f9f8;
+    color: #1a1a1a;
+    padding: 2.5rem 2rem;
+    min-height: 100vh;
+  }
+
+  .title {
+    font-size: 26px;
+    font-weight: 600;
+    margin-bottom: 4px;
+    letter-spacing: -0.3px;
+  }
+
+  .subtitle {
+    font-size: 13px;
+    color: #888;
+    margin-bottom: 1.75rem;
+  }
+
+  .callout {
+    background: #edf4ff;
+    border-radius: 10px;
+    padding: 0.85rem 1.1rem;
+    font-size: 13.5px;
+    color: #2f5fc4;
+    margin-bottom: 1.75rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-bottom: 1.75rem;
+  }
+
+  .stat {
+    background: #fff;
+    border: 0.5px solid #e5e5e3;
+    border-radius: 10px;
+    padding: 1rem 1.1rem;
+  }
+
+  .stat-val {
+    font-size: 24px;
+    font-weight: 600;
+    letter-spacing: -0.5px;
+    color: #1a1a1a;
+  }
+
+  .stat-label {
+    font-size: 12px;
+    color: #999;
+    margin-top: 3px;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .card {
+    background: #fff;
+    border: 0.5px solid #e5e5e3;
+    border-radius: 10px;
+    padding: 1.1rem 1.2rem;
+    cursor: default;
+    transition: border-color 0.15s, box-shadow 0.15s;
+  }
+
+  .card:hover {
+    border-color: #ccc;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+  }
+
+  .card-head {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin-bottom: 6px;
+  }
+
+  .card-icon {
+    font-size: 15px;
+    opacity: 0.55;
+  }
+
+  .card-title {
+    font-size: 14px;
+    font-weight: 600;
+    color: #1a1a1a;
+  }
+
+  .card-desc {
+    font-size: 12.5px;
+    color: #999;
+    line-height: 1.5;
+  }
+
+  @media (max-width: 480px) {
+    .stats { grid-template-columns: repeat(3, 1fr); }
+    .grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<p class="title">Jay's Questionbank</p>
+<p class="subtitle">Beta &nbsp;·&nbsp; Deadline 30. Juni 2026</p>
+
+<div class="callout">
+  👋 &nbsp;Neu hier? Start mit der <strong>&nbsp;Beta-Checkliste&nbsp;</strong> — dann trag dich in die Tester-Liste ein.
+</div>
+
+<div class="stats">
+  <div class="stat">
+    <div class="stat-val">39</div>
+    <div class="stat-label">Fächer</div>
+  </div>
+  <div class="stat">
+    <div class="stat-val">793</div>
+    <div class="stat-label">Altklausuren</div>
+  </div>
+  <div class="stat">
+    <div class="stat-val">23.412</div>
+    <div class="stat-label">Altfragen</div>
+  </div>
+</div>
+
+<div class="grid">
+  <div class="card">
+    <div class="card-head">
+      <span class="card-icon">✅</span>
+      <span class="card-title">Offene Aufgaben</span>
+    </div>
+    <p class="card-desc">Produkt · Legal · Business · Backend</p>
+  </div>
+  <div class="card">
+    <div class="card-head">
+      <span class="card-icon">👥</span>
+      <span class="card-title">Beta Tester</span>
+    </div>
+    <p class="card-desc">14 Admins · Fächer-Zuteilung · Checklist</p>
+  </div>
+  <div class="card">
+    <div class="card-head">
+      <span class="card-icon">📊</span>
+      <span class="card-title">Altfragen-Übersicht</span>
+    </div>
+    <p class="card-desc">39 Fächer · Mengen pro Klausur</p>
+  </div>
+  <div class="card">
+    <div class="card-head">
+      <span class="card-icon">📋</span>
+      <span class="card-title">Aufteilung</span>
+    </div>
+    <p class="card-desc">Workload · Belastungslimitation</p>
+  </div>
+  <div class="card">
+    <div class="card-head">
+      <span class="card-icon">⚠️</span>
+      <span class="card-title">Risiken & Kritik</span>
+    </div>
+    <p class="card-desc">Zuverlässigkeit · Recht · Finanzen</p>
+  </div>
+  <div class="card">
+    <div class="card-head">
+      <span class="card-icon">🗄️</span>
+      <span class="card-title">Everything DB</span>
+    </div>
+    <p class="card-desc">Alle Inhalte zentral</p>
+  </div>
+</div>
+
+</body>
+</html>
